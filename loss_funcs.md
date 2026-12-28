@@ -1,4 +1,4 @@
-# Loss & Cost Functions (Beginner Notes)
+# Loss & Cost Functions
 
 ## 1. Loss Function, Cost Function, and Difference
 
