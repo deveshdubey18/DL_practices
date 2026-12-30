@@ -12,6 +12,18 @@ The 4-Step Loop:
 -> Update Backward: Go backward through the network and tweak the weights and biases to reduce that mistake.
 -> Chain Rule (Simple Idea): Tracks how an earlier weight affects the final loss step-by-step backward to know how much to adjust it.
 -> Epochs: Repeating this loop over all data rows multiple times until the loss is as small as possible.
-'''
+```
 
+
+# **Vanishing Gradient** problem in Deep NN and backpropogation
+
+### explanation :- 
+    - occurs in  Deep Neural Networks(multiple hidden layers) and back propogation model
+    - here values of new weights same as old weights
+    - perc. of change if very low
+
+### how to recognize :
+    - when loss function dosent change aven after 1000's of epochs
+
+### 
 
