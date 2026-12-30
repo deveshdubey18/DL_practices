@@ -25,5 +25,11 @@ The 4-Step Loop:
 ### how to recognize :
     - when loss function dosent change aven after 1000's of epochs
 
-### 
+### how to handle VGP(Vanishing Gradient problem) :
+    - reduce model complexity.(reduce no. of hidden layers)
+    - use ReLU Activation function
+    - proper weight intialisaation technique
+    - batch normalization
+
+## Exploding Gradient problem is opposite of VGP. here changes are very large.
 
