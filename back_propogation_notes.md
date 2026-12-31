@@ -33,3 +33,12 @@ The 4-Step Loop:
 
 ## Exploding Gradient problem is opposite of VGP. here changes are very large.
 
+## **Early Stop and callbacks**
+- These is used to handle overfitting automatically
+- it stops the further epochs 
+
+* how to use:
+- use "callback=" parameter in .fit()
+- its value is a object of EarlyStop() class.
+
+
