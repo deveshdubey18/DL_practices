@@ -1,0 +1,90 @@
+{
+  "trial_id": "2",
+  "hyperparameters": {
+    "space": [
+      {
+        "class_name": "Choice",
+        "config": {
+          "name": "units",
+          "default": 8,
+          "conditions": [],
+          "values": [8, 16, 32, 64, 128],
+          "ordered": true
+        }
+      },
+      {
+        "class_name": "Choice",
+        "config": {
+          "name": "activation",
+          "default": "relu",
+          "conditions": [],
+          "values": ["relu", "tanh", "sigmoid"],
+          "ordered": false
+        }
+      },
+      {
+        "class_name": "Choice",
+        "config": {
+          "name": "optimizer",
+          "default": "adam",
+          "conditions": [],
+          "values": ["adam", "sgd", "rmsprop"],
+          "ordered": false
+        }
+      },
+      {
+        "class_name": "Choice",
+        "config": {
+          "name": "dropout",
+          "default": 0.1,
+          "conditions": [],
+          "values": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6],
+          "ordered": true
+        }
+      },
+      {
+        "class_name": "Int",
+        "config": {
+          "name": "num_layers",
+          "default": null,
+          "conditions": [],
+          "min_value": 1,
+          "max_value": 10,
+          "step": 1,
+          "sampling": "linear"
+        }
+      }
+    ],
+    "values": {
+      "units": 64,
+      "activation": "relu",
+      "optimizer": "sgd",
+      "dropout": 0.2,
+      "num_layers": 2
+    }
+  },
+  "metrics": {
+    "metrics": {
+      "accuracy": {
+        "direction": "max",
+        "observations": [{ "value": [0.953663965066274], "step": 4 }]
+      },
+      "loss": {
+        "direction": "min",
+        "observations": [{ "value": [0.13342239956061044], "step": 4 }]
+      },
+      "val_accuracy": {
+        "direction": "max",
+        "observations": [{ "value": [0.9561531146367391], "step": 4 }]
+      },
+      "val_loss": {
+        "direction": "min",
+        "observations": [{ "value": [0.1263274004062017], "step": 4 }]
+      }
+    }
+  },
+  "score": 0.9561531146367391,
+  "best_step": 4,
+  "status": "COMPLETED",
+  "message": null
+}
